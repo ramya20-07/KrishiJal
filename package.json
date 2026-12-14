@@ -1,0 +1,10 @@
+{
+  "name": "krishijal",
+  "version": "1.0.0",
+  "description": "KrishiJal: village-level daily irrigation advice for farmers (prototype)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.13" },
+  "license": "UNLICENSED",
+  "private": true
+}
